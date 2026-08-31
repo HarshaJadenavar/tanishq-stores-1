@@ -1,0 +1,186 @@
+ /* .floating-bar-container.active {
+            top: 107px;
+        } */
+
+        .diya-img {
+            width: 40px;
+        }
+
+        .plp-banner-section {
+            position: fixed;
+            top: 0;
+            overflow: hidden;
+            z-index: 9;
+            display: flex;
+            justify-content: center;
+            background: #F6EEEE 0% 0% no-repeat padding-box;
+            width: 100%;
+            background-repeat: no-repeat;
+            height: 40px;
+
+            .slick-vertical .slick-slide {
+                border: none;
+            }
+
+            .banner-close-btn {
+                position: absolute;
+                z-index: 10;
+                align-items: center;
+                display: flex;
+                right: 10px;
+                color: #ffffff;
+                height: 100%;
+                top: -3px;
+
+                @media only screen and (max-width:768px) {
+                    justify-content: center;
+                    align-items: center;
+                }
+            }
+
+            .banner-close-btn .close {
+                font-weight: 100;
+            }
+        }
+
+        .plp-banner-section a {
+            text-decoration: none;
+            display: block;
+        }
+
+        .countdown-container {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            align-items: center;
+            gap: 20px;
+            width: 100%;
+            font-size: 18px;
+            font-weight: 400;
+            color: #ffffff;
+            transition: all 0.5s ease-in-out;
+        }
+
+        .countdown-text {
+            font-size: 16px;
+            color: #000000;
+            text-align: center;
+            font-family: "Fraunces", serif;
+            margin: 0;
+        }
+
+        .countdown-text span {
+            font-weight: 600;
+        }
+
+       
+        .dt-shop-now {
+            padding: 1px 15px;
+            display: flex;
+            align-items: center;
+            color: #000000;
+            border-radius: 22px;
+            border: 1px solid #000000;
+            transition: all 0.5s ease-in-out;
+            margin-top: -5px;
+        }
+
+        .dt-shop-now:hover {
+            color: #000000;
+            border: 1px solid #000000;
+        }
+
+        .floating-products-count-div.count-sticky-header-on-hide {
+            top: 115px;
+        }
+
+        .left-image {
+            position: relative;
+            top: -4px;
+        }
+
+        .right-image {
+            position: relative;
+            top: -4px;
+        }
+
+        .cracker-img-left {
+            position: absolute;
+            right: 0;
+            top: -45%;
+            width: 80px;
+        }
+
+        .cracker-img-right {
+            position: absolute;
+            left: 0;
+            top: -45%;
+            width: 80px;
+        }
+
+        .cart-text {
+            display: flex;
+            gap: 5px;
+        }
+
+        /* .vertical-swiper {
+            height: 24px;
+            overflow: hidden;
+        } */
+
+        .vertical-swiper {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+        }
+
+        @media only screen and (max-width:768px) {
+
+            .left-image {
+                top: -2px;
+            }
+
+            .right-image {
+                top: 0px;
+            }
+
+            .diya-img {
+                width: 35px;
+            }
+
+           
+            .plp-banner-section {
+                height: 35px;
+            }
+
+            .floating-products-count-div.count-sticky-header-on-hide {
+                top: 108px;
+            }
+
+            .floating-bar-container.active {
+                top: 93px;
+            }
+
+            .countdown-container {
+                gap: 10px;
+            }
+
+            .countdown-text {
+                font-size: 12px;
+            }
+
+            .dt-shop-now {
+                padding: 4px 10px;
+                margin-top: 0;
+            }
+
+            .cracker-img-left {
+                left: -20px;
+            }
+
+            .cracker-img-right {
+                right: -20px;
+            }
+        }
