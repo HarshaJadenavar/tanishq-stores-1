@@ -12,7 +12,6 @@
     "ajv": "^6.12.6",
     "ajv-keywords": "^3.5.2",
     "axios": "1.14.0",
-    "google-maps-react": "^2.0.6",
     "gsap": "^3.13.0",
     "jsonp": "^0.2.1",
     "lucide-react": "^0.525.0",

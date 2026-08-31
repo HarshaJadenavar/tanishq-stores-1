@@ -1,9 +1,5 @@
 import React, { useEffect, useState } from "react";
 
-import { Map, InfoWindow, Marker, GoogleApiWrapper } from 'google-maps-react';
-import { GOOGL_MAPS_embed_API_KEY } from '../shared/config'
-import maplock from '../assets/images/maplock.svg'
-
 export function Maps(props) {
 
 
@@ -63,7 +59,5 @@ console.log("Live center:", props.center);
     </div>
   </React.Fragment>
 }
-export default GoogleApiWrapper({
-  apiKey: (GOOGL_MAPS_embed_API_KEY)
-})(Maps)
+export default Maps
 
